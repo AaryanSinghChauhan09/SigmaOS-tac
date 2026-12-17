@@ -32,3 +32,7 @@ cargo fmt --check
   quantifiers; `\{\}` literal; `[:class:]` not special; `^`/`$` are
   line anchors; `.` excludes newline. `translate_gnu_regex` in lib.rs
   maps this to Rust `regex` syntax.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-tac-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
