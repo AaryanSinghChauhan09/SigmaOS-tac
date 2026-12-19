@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tac-maintenance
-description: Maintain SigmaOS-tac (system): tac — write each file to standard output, last line first (GNU tac-inspired)
+description: "Maintain SigmaOS-tac (system): tac — write each file to standard output, last line first (GNU tac-inspired)"
 ---
 
 # SigmaOS-tac Maintenance & Parity Skill
