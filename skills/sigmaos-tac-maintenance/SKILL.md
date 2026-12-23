@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-tac` code, tests, manifests, or docum
 |-------|-------|
 | **Name** | `SigmaOS-tac` |
 | **Kebab** | `tac` |
-| **Description** | tac — write each file to standard output, last line first (GNU tac-inspired) |
+| **Description** | Write each file to standard output, last line first (GNU tac-inspired) |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

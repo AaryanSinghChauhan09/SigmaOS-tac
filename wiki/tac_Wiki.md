@@ -1,6 +1,6 @@
 # SigmaOS-tac Component Wiki
 
-tac — write each file to standard output, last line first (GNU tac-inspired)
+Write each file to standard output, last line first (GNU tac-inspired)
 
 ## Overview
 

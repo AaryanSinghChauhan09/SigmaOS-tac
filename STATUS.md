@@ -3,7 +3,7 @@
 ## Component
 
 - **Name:** SigmaOS-tac
-- **Description:** tac — write each file to standard output, last line first (GNU tac-inspired)
+- **Description:** Write each file to standard output, last line first (GNU tac-inspired)
 - **Manifest:** `COMPONENT.toml`
 - **Agent rules:** `AGENTS.md`
 
