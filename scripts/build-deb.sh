@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Write each file to standard output, last line first
- Write each file to standard output, last line first
+ SigmaOS component: Write each file to standard output, last line first
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
