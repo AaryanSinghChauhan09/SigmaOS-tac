@@ -1,6 +1,7 @@
 ## SigmaOS-tac
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-tac — Development Plan
 - [tac_Wiki](tac_Wiki.md) — SigmaOS-tac Component Wiki
 
 ## Fleet
